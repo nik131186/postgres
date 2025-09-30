@@ -12,7 +12,8 @@ import java.util.List;
 @Slf4j
 public class UserDetailsService {
 
-    private final EmployeeRepo employeeRepo;
+    @Autowired
+    private EmployeeRepo employeeRepo;
 
     public UserDetailsService(EmployeeRepo employeeRepo) {
         this.employeeRepo = employeeRepo;
